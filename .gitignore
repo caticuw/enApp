@@ -1,0 +1,31 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+**/GeneratedPluginRegistrant.*
+**/ephemeral/
+
+# Node.js dependencies
+node_modules/
+
+# Apple / IDE
+.DS_Store
+*.xcuserstate
+xcuserdata/
+.idea/
+.vscode/
+
+# Local secrets and runtime data
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+services/api/data/
+
+# Read-only requirement review scratch files
+tmp/
